@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #F8F5F0;
+  --color-surface: #FFFFFF;
+  --color-surface2: #F4F1EA;
+  --color-border: #E5E0D5;
+  --color-primary: #2A9D8F;
+  --color-primary-d: #1F7A6F;
+  --color-green: #3CB371;
+  --color-amber: #E9B24D;
+  --color-red: #E76F51;
+  --color-text: #2C2C2C;
+  --color-text-2: #5C5C5C;
+  --color-text-3: #8A8A8A;
+  
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+.dark {
+  --color-bg: #121212;
+  --color-surface: #1E1E1E;
+  --color-surface2: #2A2A2A;
+  --color-border: #333333;
+  --color-primary: #38B2A3;
+  --color-primary-d: #2A9D8F;
+  --color-green: #45C77F;
+  --color-amber: #F0C46B;
+  --color-red: #F08065;
+  --color-text: #F0F0F0;
+  --color-text-2: #A0A0A0;
+  --color-text-3: #707070;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
