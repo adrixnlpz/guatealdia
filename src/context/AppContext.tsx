@@ -68,8 +68,8 @@ export const AppProvider: React.FC<{children: React.ReactNode}> = ({ children })
   const [navItems, setNavItems] = useState<NavItem[]>([
     { id: 'home', label: 'Inicio', iconName: 'Home' },
     { id: 'documents', label: 'Docs', iconName: 'FileText' },
-    { id: 'fines', label: 'Multas', iconName: 'AlertTriangle' },
-    { id: 'calculators', label: 'Calcular', iconName: 'Calculator' },
+    { id: 'vehicles', label: 'Vehículos', iconName: 'Car' },
+    { id: 'reportes', label: 'Denuncias', iconName: 'Megaphone' },
     { id: 'settings', label: 'Config', iconName: 'Settings' },
   ]);
   
